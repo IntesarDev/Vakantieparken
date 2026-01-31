@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ParkenDL_File.FileProcessor">
+    <Position X="1" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>FileProcessor.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Orientation="Right" Position="0.533" />
+  </Class>
+  <Interface Name="ParkenBL.Interfaces.IFileProcessor">
+    <Position X="3.5" Y="1" Width="1.5" />
+    <TypeIdentifier />
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

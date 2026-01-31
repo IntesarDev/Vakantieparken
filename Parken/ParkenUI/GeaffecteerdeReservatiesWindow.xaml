@@ -1,0 +1,36 @@
+﻿<Window x:Class="ParkenUI.GeaffecteerdeReservatiesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ParkenUI"
+        mc:Ignorable="d"
+        Title="Geaffecteerde reservaties met details" WindowState="Maximized" Width="1077" Height="792">
+    <Grid Background="AntiqueWhite">
+        <StackPanel>
+            <TextBlock Text="Hieronder vind geaffecteerde reservaties met details" FontWeight="Bold" FontSize="16" Margin="0,0,0,10" Width="401"/>
+            <DataGrid x:Name="ReservatiesDataGrid" AutoGenerateColumns="False" Width="993" Height="600" Margin="0,0,0,20" BorderThickness="3" RenderTransformOrigin="0.5,0.5">
+                <DataGrid.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform AngleY="0.096"/>
+                        <RotateTransform/>
+                        <TranslateTransform Y="0.798"/>
+                    </TransformGroup>
+                </DataGrid.RenderTransform>
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Reservatie id" Binding="{Binding ReservatieID}" Width="Auto" />
+                    <DataGridTextColumn Header="Klant naam" Binding="{Binding KlantNaam}" Width="Auto" />
+                    <DataGridTextColumn Header="Klant adres" Binding="{Binding KlantAdres}" Width="Auto" />
+                    <DataGridTextColumn Header="Start datum" Binding="{Binding StartDatum, StringFormat={}{0:dd/MM/yyyy}}" Width="Auto" />
+                    <DataGridTextColumn Header="Eind datum" Binding="{Binding EindDatum, StringFormat={}{0:dd/MM/yyyy}}" Width="Auto" />
+                    <DataGridTextColumn Header="Park naam" Binding="{Binding ParkNaam}" Width="Auto" />
+                    <DataGridTextColumn Header="Park locatie" Binding="{Binding ParkLocatie}" Width="Auto" />
+                    <DataGridTextColumn Header="Huis adres" Binding="{Binding HuisAdres}" Width="Auto" />
+                    <DataGridTextColumn Header="Huis nummer" Binding="{Binding HuisNummer}" Width="Auto" />
+                </DataGrid.Columns>
+            </DataGrid>
+            <Button Content="Terug naar hoofdpagina" Width="805" Height="42" HorizontalAlignment="Center" Click="TerugNaarHoofdpagina_Click" Margin="10" BorderThickness="3"  FontWeight="Bold" FontSize="22" />
+        </StackPanel>
+    </Grid>
+</Window>

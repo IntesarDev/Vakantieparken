@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ParkenDL_SQL.ParkenRepository">
+    <Position X="0.5" Y="0.5" Width="3.5" />
+    <TypeIdentifier>
+      <HashCode>EAAIAAABAAACAAgQAAASEAAACACAAAAIAAAAIBAAAAA=</HashCode>
+      <FileName>ParkenRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Orientation="Right" Position="1.64" />
+  </Class>
+  <Interface Name="ParkenBL.Interfaces.IParkenRepository">
+    <Position X="5.5" Y="1" Width="3.25" />
+    <TypeIdentifier />
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

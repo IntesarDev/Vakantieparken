@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ParkenBL.Model.Faciliteit">
+    <Position X="3.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Model\Faciliteit.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.Model.Huis">
+    <Position X="1" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIACAAAAAAAAABRAAACAgAAAAACACAAAAQAAAAAAQAA=</HashCode>
+      <FileName>Model\Huis.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Park" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="Reservaties" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="ParkenBL.Model.Klant">
+    <Position X="5.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Model\Klant.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.Model.Park">
+    <Position X="1" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAACAEAAQAAAAABAAAAAABAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Model\Park.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Huizen" />
+      <Property Name="Faciliteiten" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="ParkenBL.Model.Reservatie">
+    <Position X="3.5" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAgQAAAAAAAAAAACAAAAAAAgAAAAAAAAA=</HashCode>
+      <FileName>Model\Reservatie.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Klant" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ParkenBL.Managers.BestandenDataUploadManager">
+    <Position X="7" Y="5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQABAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Managers\BestandenDataUploadManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.Managers.ParkenManager">
+    <Position X="7.25" Y="0.5" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>EEICADCQAAAAAAgAQAAQACAAAAAAAAAAAAAABIIAAAA=</HashCode>
+      <FileName>Managers\ParkenManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.Exceptions.DomeinException">
+    <Position X="0.75" Y="7" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\DomeinException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.Exceptions.ManagerException">
+    <Position X="3.5" Y="7" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\ManagerException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.DTOs.GeaffecteerdeReservatieInfo">
+    <Position X="13.5" Y="3.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAEAAAAAQAAQAIAASAAAAAAAgAAAAAgAAA=</HashCode>
+      <FileName>DTOs\GeaffecteerdeReservatieInfo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.DTOs.ParkInfo">
+    <Position X="11.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAACAAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ParkInfo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.DTOs.ReservatiesOpKlantInfo">
+    <Position X="11" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAQAEAAAAAAAAAAIAASAgAAAAAgAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ReservatiesOpKlantInfo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.DTOs.ReservatiesOpParkEnPeriodeInfo">
+    <Position X="13.25" Y="0.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAAAAAAAAAAAAAAIIASAgAAAAAgAAAAAgAAA=</HashCode>
+      <FileName>DTOs\ReservatiesOpParkEnPeriodeInfo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ParkenBL.DTOs.HuisInfo">
+    <Position X="14" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIACAAAAAAAAABBEAAAAAAAAAACAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\HuisInfo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="ParkenBL.Interfaces.IFileProcessor">
+    <Position X="7.5" Y="8.25" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Interfaces\IFileProcessor.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ParkenBL.Interfaces.IParkenRepository">
+    <Position X="10" Y="6" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>EAAIAAABAAACAAgQAAASEAAACACAAAAAAAAAIBAAAAA=</HashCode>
+      <FileName>Interfaces\IParkenRepository.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
